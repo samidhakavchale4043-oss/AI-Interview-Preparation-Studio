@@ -1,0 +1,6 @@
+{
+  "name": "PrepDesk – AI Interview Preparation Studio",
+  "description": "A focused interview preparation studio with AI-generated technical questions, interactive answer coaching, drill mode, saved sets, and study digests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
